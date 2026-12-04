@@ -257,7 +257,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "",
+        "last_occupied": "{\"filename\":\"pfte-stop-for-dryer-box-remix_plate_4.gcode\",\"job_id\":\"0001A1\",\"object_height\":41.64,\"start_time\":1796341594.643241}",
         "outlines": "{\"filename\":\"pfte-stop-for-dryer-box-remix_plate_4.gcode\",\"objects\":[]}"
       },
       "default_macros": {
