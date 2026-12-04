@@ -538,10 +538,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.33531948924064636
+        "heat_rate": 0.36149537563323975
       },
       "heater_bed": {
-        "heat_rate": 15.743693351745605
+        "heat_rate": 16.621679306030273
       }
     }
   },
