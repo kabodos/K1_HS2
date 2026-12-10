@@ -257,8 +257,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"pfte-stop-for-dryer-box-remix_plate_5.gcode\",\"job_id\":\"0001A2\",\"object_height\":20.2,\"start_time\":1796345437.4441948}",
-        "outlines": "{\"filename\":\"pfte-stop-for-dryer-box-remix_plate_5.gcode\",\"objects\":[]}"
+        "last_occupied": "",
+        "outlines": "{\"filename\":\"Knitted_Nutcracker_-_Christmas.gcode\",\"objects\":[]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
