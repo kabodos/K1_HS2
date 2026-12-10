@@ -257,8 +257,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Mini_babbo_natale_-_No_AMS_-_Toy_Keychain.gcode\",\"job_id\":\"0001A4\",\"object_height\":5.16,\"start_time\":1796866317.1002994}",
-        "outlines": "{\"filename\":\"Mini_babbo_natale_-_No_AMS_-_Toy_Keychain.gcode\",\"objects\":[]}"
+        "last_occupied": "",
+        "outlines": "{\"filename\":\"Knitted_Nutcracker_-_Christmas.gcode\",\"objects\":[]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
