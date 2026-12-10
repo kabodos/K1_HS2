@@ -257,7 +257,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Knitted_Nutcracker_-_Christmas.gcode\",\"job_id\":\"0001A7\",\"object_height\":5.64,\"start_time\":1796886662.7207184}",
+        "last_occupied": "",
         "outlines": "{\"filename\":\"Knitted_Nutcracker_-_Christmas.gcode\",\"objects\":[]}"
       },
       "default_macros": {
