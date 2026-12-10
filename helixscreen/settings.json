@@ -257,7 +257,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "",
+        "last_occupied": "{\"filename\":\"Knitted_Nutcracker_-_Christmas.gcode\",\"job_id\":\"0001A8\",\"object_height\":16.2,\"start_time\":1796888009.6074064}",
         "outlines": "{\"filename\":\"Knitted_Nutcracker_-_Christmas.gcode\",\"objects\":[]}"
       },
       "default_macros": {
@@ -372,20 +372,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 173.5347222213895
+            "used_h": 173.57944444361016
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 173.5347222213895
+            "used_h": 173.57944444361016
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 173.5347222213895
+            "used_h": 173.57944444361016
           }
         },
-        "total_h": 173.5347222213895
+        "total_h": 173.57944444361016
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
