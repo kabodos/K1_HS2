@@ -11,8 +11,8 @@
     "drm_device": "",
     "gcode_preview_rate": {
       "board": "unknown/2c/2400bm/800x480/16bpp",
-      "rate": 21.854316643911393,
-      "version": "1.1.1 (334379d)"
+      "rate": 17.96742162950511,
+      "version": "1.1.4 (fc308b7)"
     },
     "gcode_render_mode": 0,
     "gpu_3d_blocked": false,
