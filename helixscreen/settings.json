@@ -257,8 +257,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Knitted_Nutcracker_-_Christmas.gcode\",\"job_id\":\"0001A9\",\"object_height\":19.08,\"start_time\":1796893304.8643692}",
-        "outlines": "{\"filename\":\"Knitted_Nutcracker_-_Christmas.gcode\",\"objects\":[]}"
+        "last_occupied": "",
+        "outlines": "{\"filename\":\"puszka na kamere dół 40.gcode\",\"objects\":[]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
