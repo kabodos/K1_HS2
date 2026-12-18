@@ -257,7 +257,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"puszka na kamere dół 40.gcode\",\"job_id\":\"0001AA\",\"object_height\":40.0,\"start_time\":1797620368.9813786}",
+        "last_occupied": "",
         "outlines": "{\"filename\":\"puszka na kamere dół 40.gcode\",\"objects\":[]}"
       },
       "default_macros": {
@@ -372,20 +372,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 178.07611111011937
+            "used_h": 178.17027777678274
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 178.07611111011937
+            "used_h": 178.17027777678274
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 178.07611111011937
+            "used_h": 178.17027777678274
           }
         },
-        "total_h": 178.07611111011937
+        "total_h": 178.17027777678274
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
