@@ -257,7 +257,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"puszka na kamere dół 40.gcode\",\"job_id\":\"0001AB\",\"object_height\":40.0,\"start_time\":1797625856.4312332}",
+        "last_occupied": "",
         "outlines": "{\"filename\":\"puszka na kamere dół 40.gcode\",\"objects\":[]}"
       },
       "default_macros": {
