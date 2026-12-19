@@ -257,7 +257,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "",
+        "last_occupied": "{\"filename\":\"Bambu_Spool.gcode\",\"job_id\":\"0001AD\",\"object_height\":34.1813,\"start_time\":1797646833.134885}",
         "outlines": "{\"filename\":\"Bambu_Spool.gcode\",\"objects\":[]}"
       },
       "default_macros": {
@@ -372,20 +372,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 184.0863888876867
+            "used_h": 184.12944444324074
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 184.0863888876867
+            "used_h": 184.12944444324074
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 184.0863888876867
+            "used_h": 184.12944444324074
           }
         },
-        "total_h": 184.0863888876867
+        "total_h": 184.12944444324074
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
