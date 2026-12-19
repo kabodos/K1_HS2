@@ -257,7 +257,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Bambu_Spool.gcode\",\"job_id\":\"0001AC\",\"object_height\":40.8,\"start_time\":1797633376.9721797}",
+        "last_occupied": "",
         "outlines": "{\"filename\":\"Bambu_Spool.gcode\",\"objects\":[]}"
       },
       "default_macros": {
